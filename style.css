@@ -100,3 +100,38 @@ button:hover {
 .dark-mode .project-card {
   background: rgba(255,255,255,0.05);
 }
+.project-card {
+  padding: 20px;
+  margin: 15px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* 🔥 SPECIAL CAPSTONE HIGHLIGHT */
+.capstone {
+  border: 3px solid #2c3e50;
+  background: linear-gradient(135deg, #f8f9ff, #eef3ff);
+  transform: scale(1.02);
+  position: relative;
+}
+
+/* Add a badge */
+.capstone::before {
+  content: "CAPSTONE PROJECT";
+  position: absolute;
+  top: -10px;
+  left: 15px;
+  background: #2c3e50;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  letter-spacing: 1px;
+}
+
+/* Hover effect */
+.capstone:hover {
+  transform: scale(1.04);
+  transition: 0.2s ease-in-out;
+}
