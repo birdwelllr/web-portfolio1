@@ -105,28 +105,16 @@ button:hover {
 
 /* 🔥 SPECIAL CAPSTONE HIGHLIGHT */
 .capstone {
-  border: 3px solid #2c3e50;
-  background: linear-gradient(135deg, #f8f9ff, #eef3ff);
-  transform: scale(1.02);
+  border: 3px solid #ffffff;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(20px);
   position: relative;
+  transform: scale(1.03);
 }
 
-/* Add a badge */
-.capstone::before {
-  content: "CAPSTONE PROJECT";
-  position: absolute;
-  top: -10px;
-  left: 15px;
-  background: #2c3e50;
+/* Make sure text is visible */
+.capstone h3,
+.capstone p,
+.capstone a {
   color: white;
-  font-size: 12px;
-  padding: 4px 8px;
-  border-radius: 6px;
-  letter-spacing: 1px;
-}
-
-/* Hover effect */
-.capstone:hover {
-  transform: scale(1.04);
-  transition: 0.2s ease-in-out;
 }
